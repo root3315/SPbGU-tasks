@@ -6,3 +6,12 @@ venv/
 
 # Файл, который создают программы телефонного справочника
 contacts.txt
+
+# Файлы, которые создают программы задания на потоки
+lines.txt
+filtered.txt
+result.txt
+students.dat
+numbers.dat
+operations.log
+filtered_report.txt

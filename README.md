@@ -57,6 +57,12 @@ SPbGU-tasks/
 │   ├── materials/
 │   ├── python/
 │   └── cpp/
+├── task-01-21-streams/
+│   ├── assignment.md
+│   ├── data/
+│   ├── materials/
+│   ├── python/
+│   └── cpp/
 ├── control-06-time/
 │   ├── assignment.md
 │   ├── python/
@@ -141,6 +147,17 @@ SPbGU-tasks/
 - Файл `task_NN` решает обе задачи варианта NN, `solution` открывает меню с выбором варианта.
 - Исходное задание: [assignment-source.docx](task-01-14-datetime/materials/assignment-source.docx)
 - [Пример решения варианта 14](task-01-14-datetime/materials/examples.docx)
+
+### Программирование · потоки ввода-вывода
+
+В [условии](task-01-21-streams/assignment.md) 21 задача на потоки: таблицы через `setw` и `setfill`, точность вывода, сброс ошибок `cin`, текстовые файлы (нумерация строк, статистика чисел, аналог `wc`, фильтр и замена слов, разбор CSV), бинарные файлы со структурами (`write`, `read`, дозапись, `seekg`/`seekp`, инверсия чисел) и строковые потоки (сумма чисел, разбор строки, лог через `ostringstream`, проверка IP, учёт товаров). В конце условия перечислено, чем оно отличается от исходного файла.
+
+- [Решение на Python](task-01-21-streams/python/solution.py)
+- [Решение на C++](task-01-21-streams/cpp/solution.cpp)
+- Отдельные решения `task_01`–`task_21` лежат в папках `python/` и `cpp/`. Файл `solution` открывает меню с выбором задачи.
+- Примеры входных файлов лежат в `data/`, программы удобно запускать из этой папки. Файлы, которые создают программы, в репозиторий не попадают.
+- Исходное задание: [assignment-source.docx](task-01-21-streams/materials/assignment-source.docx)
+- [Пример решения задачи 21](task-01-21-streams/materials/examples.docx)
 
 ### Текущий контроль · класс «Время»
 

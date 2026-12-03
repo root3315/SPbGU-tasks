@@ -63,6 +63,12 @@ SPbGU-tasks/
 │   ├── materials/
 │   ├── python/
 │   └── cpp/
+├── task-01-21-coroutines/
+│   ├── assignment.md
+│   ├── data/
+│   ├── materials/
+│   ├── python/
+│   └── cpp/
 ├── control-06-time/
 │   ├── assignment.md
 │   ├── python/
@@ -158,6 +164,16 @@ SPbGU-tasks/
 - Примеры входных файлов лежат в `data/`, программы удобно запускать из этой папки. Файлы, которые создают программы, в репозиторий не попадают.
 - Исходное задание: [assignment-source.docx](task-01-21-streams/materials/assignment-source.docx)
 - [Пример решения задачи 21](task-01-21-streams/materials/examples.docx)
+
+### Программирование · сопрограммы
+
+В [условии](task-01-21-coroutines/assignment.md) 20 задач на сопрограммы C++20: генераторы (прогрессия, простые числа, пакеты, случайные числа, ленивый поиск), ленивые задачи (факториал, цепочка, кэш, сброс), свои объекты ожидания (таймер, чтение файла, WhenAll, ограничение частоты, пул потоков), исключения, аллокатор кадра, отмена через `stop_token`, конечный автомат и событийный цикл. Задачи 5 в исходнике нет, номера сохранены. В конце условия перечислено, чем оно отличается от исходного файла.
+
+- [Решение на Python](task-01-21-coroutines/python/solution.py)
+- [Решение на C++](task-01-21-coroutines/cpp/solution.cpp) — нужен C++20
+- Отдельные решения `task_NN` лежат в папках `python/` и `cpp/`. Файл `solution` открывает меню с выбором задачи.
+- Исходное задание: [assignment-source.docx](task-01-21-coroutines/materials/assignment-source.docx)
+- [Пример решения задачи 21](task-01-21-coroutines/materials/examples.docx)
 
 ### Текущий контроль · класс «Время»
 

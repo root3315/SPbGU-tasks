@@ -15,3 +15,6 @@ students.dat
 numbers.dat
 operations.log
 filtered_report.txt
+
+# Файлы, которые создают программы задания на бинарные файлы
+variant_*.dat

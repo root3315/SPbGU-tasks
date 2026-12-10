@@ -69,6 +69,11 @@ SPbGU-tasks/
 │   ├── materials/
 │   ├── python/
 │   └── cpp/
+├── task-01-20-datetime-apps/
+│   ├── assignment.md
+│   ├── materials/
+│   ├── python/
+│   └── cpp/
 ├── control-06-time/
 │   ├── assignment.md
 │   ├── python/
@@ -174,6 +179,16 @@ SPbGU-tasks/
 - Отдельные решения `task_NN` лежат в папках `python/` и `cpp/`. Файл `solution` открывает меню с выбором задачи.
 - Исходное задание: [assignment-source.docx](task-01-21-coroutines/materials/assignment-source.docx)
 - [Пример решения задачи 21](task-01-21-coroutines/materials/examples.docx)
+
+### Программирование · дата и время в прикладных задачах
+
+В [условии](task-01-20-datetime-apps/assignment.md) 20 вариантов по две задачи: месяцы, дни и часы между датами и временем, форматирование даты и времени (название месяца, день недели, am/pm), миллисекунды, а также прикладные расчёты: стиральная машина, время работы программы, отчётный квартал, трамвай, забег на 3000 м, старт корабля, гонка, будильник, микроволновка, визит к доктору, каникулы, юбилеи, осмотр лифта, рабочая смена, пропускной режим, поставки, ТО и гарантия. В конце условия перечислено, чем оно отличается от исходного файла.
+
+- [Решение на Python](task-01-20-datetime-apps/python/solution.py)
+- [Решение на C++](task-01-20-datetime-apps/cpp/solution.cpp)
+- Файл `task_NN` решает обе задачи варианта NN, `solution` открывает меню с выбором варианта.
+- Исходное задание: [assignment-source.docx](task-01-20-datetime-apps/materials/assignment-source.docx)
+- [Пример решения другого варианта](task-01-20-datetime-apps/materials/examples.docx)
 
 ### Текущий контроль · класс «Время»
 

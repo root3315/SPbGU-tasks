@@ -74,6 +74,11 @@ SPbGU-tasks/
 │   ├── materials/
 │   ├── python/
 │   └── cpp/
+├── task-01-20-binary-files/
+│   ├── assignment.md
+│   ├── materials/
+│   ├── python/
+│   └── cpp/
 ├── control-06-time/
 │   ├── assignment.md
 │   ├── python/
@@ -189,6 +194,16 @@ SPbGU-tasks/
 - Файл `task_NN` решает обе задачи варианта NN, `solution` открывает меню с выбором варианта.
 - Исходное задание: [assignment-source.docx](task-01-20-datetime-apps/materials/assignment-source.docx)
 - [Пример решения другого варианта](task-01-20-datetime-apps/materials/examples.docx)
+
+### Программирование · бинарные файлы со структурами
+
+В [условии](task-01-20-binary-files/assignment.md) 20 вариантов: создать бинарный файл из структур и обработать его записи. Товары и склад, слесари завода, мониторы и телевизоры, компьютеры, футболисты, книги, работники и пенсия, джазовые альбомы, сотрудники, автомобили, телестудия, студенты, рейсы, магазин электроники, пациенты, фильмы и легкоатлеты. В конце условия перечислено, чем оно отличается от исходного файла.
+
+- [Решение на Python](task-01-20-binary-files/python/solution.py)
+- [Решение на C++](task-01-20-binary-files/cpp/solution.cpp)
+- Отдельные решения `task_01`–`task_20` лежат в папках `python/` и `cpp/`. Файл `solution` открывает меню с выбором варианта.
+- Программы создают `variant_NN.dat` в папке, из которой запущены. Байты файла у C++ и Python одинаковые. В репозиторий эти файлы не попадают.
+- Исходное задание: [assignment-source.docx](task-01-20-binary-files/materials/assignment-source.docx)
 
 ### Текущий контроль · класс «Время»
 
